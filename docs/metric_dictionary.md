@@ -28,7 +28,9 @@ Tier: 1 = drives decisions, 2 = supporting context, 3 = experimental (never driv
 | Calories / protein | kcal, g | daily, 7-day mean | 1 (when logged) | C | B | Yes | Yes | 5 of 7 days | Logging error 10-30% |
 | Alcohol drinks | count | weekly | 2 | B (self) | B | No | Yes | weekly | — |
 | Posture wall test (occiput/tragus-to-wall) | cm | mean of 2 trials, biweekly | 1 | B | O | No | Yes | biweekly | ~0.5-1 cm (estimate until measured) |
-| Photo posture angles | cm/deg | per session | 3 | D | O | No | Experimental | — | Observed 5-11 cm within one session |
+| Photo posture angles | cm/deg | per session | 3 | D | O | No | Experimental | — | Can vary by several cm within one session |
 | Check-in scores (energy, soreness, mood, hunger 1-5) | score | daily | 2 | C | C | Yes | Yes | daily | ±1 |
+
+MDC values are typical, provisional figures from published test-retest work and common devices. Check your equipment: your own MDC can be measured by repeating the measurement 2-3 times on a stable day.
 
 Rules: one canonical source per metric (per-user registry); never switch source or aggregation silently; a change of device gets a splice/offset in normalized columns; tier-3 metrics are logged but labeled experimental in every chart.

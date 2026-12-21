@@ -29,3 +29,5 @@ charts/
 # Exception: reviewed share-safe example charts (relative values only)
 !examples/charts/
 !examples/charts/*.png
+!examples/charts/synthetic/
+!examples/charts/synthetic/*.png

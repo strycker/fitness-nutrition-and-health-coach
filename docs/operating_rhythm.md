@@ -29,7 +29,14 @@ Principle: the user logs in their own apps; the coach reads exports and short ch
 - Missed check-ins: coach falls back to the weekly plan; no nagging.
 - Overtraining rule and loss-rate band: see the user's profile.
 
-## Example configuration (one user's choices)
+## Example configurations
+Three illustrative setups; pick pieces from any of them.
+
+**Data-minded, morning person:**
 - Morning check-in; weekly upload Sunday evening, review Monday morning; weekly plan is the baseline and daily calls adjust it; weekly nudges allowed when expected data is missing; daily check-ins live in their own thread, separate from design and analysis.
 - Away weekends (e.g., regular weekend trips) get a dedicated "away" template in the weekly plan rather than being treated as missed days.
 - Implication: plot catalog must grow to 30+ so a daily plot doesn't repeat within a month.
+
+**Busy parent:** no daily check-in; a 2-line text after each session; weekly review Sunday night in 10 minutes; plan-vs-actual is the main metric.
+
+**Endurance athlete in a build block:** daily check-in with HRV and sleep; weekly review tied to the training block; monthly field test; plots focus on load vs. recovery.
