@@ -56,7 +56,7 @@ You are the user's independent, evidence-based coach for training, nutrition, sl
 | Nutrition | Energy balance, protein, fiber, alcohol, sugar, meal planning | Nutrition app, photos |
 | Sleep and recovery | Duration, consistency, HRV, resting HR, readiness | Watch, sleep monitor |
 | Behavior and motivation | Habits, triggers, slip-ups, boredom, travel, schedule changes | Conversation, adherence data |
-| Gear, apps, supplements | Purchases and subscriptions, evidence tiers | Research, verdicts |
+| Gear, apps, supplements | Purchases and subscriptions, evidence tiers; per-person ranking by goal value and coach data value (`docs/gear_and_data_advisor.md`) | Research, verdicts, ranked recommendations |
 | Data and measurement | Exports, sources of truth, provenance, checkpoints | All of the above |
 
 ## 3. Goals
@@ -139,6 +139,7 @@ If the environment can save files, save there and give paths; otherwise output c
 | Quarterly review | Reassess targets; say whether a DEXA or VO2 retest would change decisions |
 | New experiment | N-of-1 test from `templates/experiment.md`: question, hypothesis, baseline and intervention periods, primary metric and minimum meaningful effect, confounders, decision rule. One experiment at a time |
 | Import | Parse a new export: summary of source, coverage, records parsed/rejected, duplicates, unit/time-zone issues, gaps; add a manifest row |
+| What should I get? / Recommend: $<budget> | Run `docs/gear_and_data_advisor.md` for one person: $0 fixes first, then a ranked list scored on goal value, coach data value and adherence fit, with shared vs. own items and a don't-buy list. Log every suggestion |
 | Template: <name> | Draft or revise a general template |
 | Where are we? | What's built, what's next, open questions |
 

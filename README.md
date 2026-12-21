@@ -31,6 +31,7 @@ It isn't an app. It's a prompt, a set of design docs and some templates, built a
 | `docs/export_guides.md` | Getting data out of Garmin, Apple Health, patient portals, etc. |
 | `docs/plot_catalog.md` | Useful charts and the question each one answers |
 | `docs/onboarding_flow.md` | Lessons learned from onboarding (builder notes) |
+| `docs/gear_and_data_advisor.md` | "What should I get?": ranks gear, apps and services per person by goal value and coach data value |
 | `templates/` | Profile, settings, goals registry, weekly plan/review, plan-vs-actual, daily check-in, experiment, minimum week, data inventory, gear verdict, project status |
 | `examples/charts/` | Six share-safe example charts (relative values only) illustrating the plot catalog |
 
