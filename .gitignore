@@ -1,0 +1,31 @@
+# Personal data never goes in this repo
+users/
+data/
+reports/
+scans/
+photos/
+charts/
+*.csv
+!templates/*.csv
+*.xlsx
+*.xml
+*.json
+*.zip
+*.fit
+*.gpx
+*.glb
+*.obj
+*.ply
+*.usdz
+*.png
+*.jpg
+*.jpeg
+*.heic
+*.mov
+*.mp4
+*.pdf
+.env
+
+# Exception: reviewed share-safe example charts (relative values only)
+!examples/charts/
+!examples/charts/*.png
