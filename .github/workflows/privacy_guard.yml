@@ -1,0 +1,24 @@
+name: privacy-guard
+on:
+  pull_request:
+  push:
+    branches: [main]
+jobs:
+  check-file-types:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Block personal-data file types outside allowed paths
+        run: |
+          # Allowed: templates/*.csv and the reviewed example charts.
+          bad=$(git ls-files | grep -Ei '\.(csv|xlsx|xml|json|zip|fit|gpx|tcx|glb|obj|ply|usdz|png|jpe?g|heic|mov|mp4|pdf)$' \
+            | grep -Ev '^templates/[^/]+\.csv$' \
+            | grep -Ev '^examples/charts/([^/]+|synthetic/[^/]+)\.png$' || true)
+          bad="$bad$(git ls-files | grep -E '^(users|data|reports|scans|photos)/' || true)"
+          if [ -n "$bad" ]; then
+            echo "These files look like personal data or aren't in an allowed path:"
+            echo "$bad"
+            echo "See docs/public_release_checklist.md"
+            exit 1
+          fi
+          echo "No personal-data file types found."

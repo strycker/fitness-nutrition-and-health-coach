@@ -1,6 +1,6 @@
 # Onboarding flow (general, any user)
 
-- Version: 0.1 draft, 2026-12-17. Built from a first user's onboarding; general rules only.
+- Version: 0.1 draft, 2026-12-17. Built from early onboardings; general rules only.
 - Domains: all; Phase 1 covers Medical and safety, Body composition, Cardio and VO2.
 
 ## Phase 0: Kickoff decisions

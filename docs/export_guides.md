@@ -23,7 +23,7 @@ Sources: https://www.premierhealth.com/faq/how-do-i-download-a-portable-copy-of-
 ## Getting files to the coach
 In order of preference: (1) give the coach read access to a local folder holding the zips; (2) a cloud-drive folder the coach can read; (3) upload the zips in chat. Raw exports stay in their original formats.
 
-## Garmin export: what actually arrives (verified 2026-12-18 on a real export)
+## Garmin export: what actually arrives (checked 2026-12; verify on yours)
 Folder `DI_CONNECT/` with subfolders (DI-Connect-Fitness, -User, -Uploaded-Files, -Social, -GOLF, plus wellness/metrics/aggregator folders). Useful files, found by name (JSON unless noted):
 - `*_userBioMetrics.json`: weight + Index scale body comp (`weight.sourceType = INDEX_SCALE`, grams), plus FTP, LTHR, VO2max history. This is the weight file; there is no separate "weight" file.
 - `*_sleepData.json` (~100-day chunks): stages, sleep score (newer watches only), SpO2, respiration.
@@ -36,7 +36,7 @@ Folder `DI_CONNECT/` with subfolders (DI-Connect-Fitness, -User, -Uploaded-Files
 Tips: Drive's connector can't download files over 10 MB, so unzip into Drive (or upload big zips in chat). Wrist SpO2 lows and Garmin's VO2max/LTHR estimates need sanity checks against lab or field tests.
 
 ## Amazon order history (checked 2026-12-18)
-- Amazon retired the old Order History Reports tool. Use Account & Lists > Account > Data and privacy > Request your data (working URL confirmed by a user 2026-12-18: https://www.amazon.com/privacy-center/data-requests/preview.html ; the older /hz/privacy-central/ URL is dead). Select only "Your Orders" (not "all", which is slower and fails more often). Amazon emails a time-limited link, usually within 1–3 days.
+- Amazon retired the old Order History Reports tool. Use Account & Lists > Account > Data and privacy > Request your data (working URL as of 2026-12: https://www.amazon.com/privacy-center/data-requests/preview.html ; the older /hz/privacy-central/ URL is dead). Select only "Your Orders" (not "all", which is slower and fails more often). Amazon emails a time-limited link, usually within 1–3 days.
 - Contents: a ZIP with `Your Orders/Order History.csv`, one row per line item (product, date, price, status, shipping), back to the first order. Source: https://takeoutday.org/guides/how-to-download-amazon-data
 - Privacy: the CSV includes shipping/billing addresses and payment type. On import, keep only date, product name, quantity and price; drop the address and payment columns.
 - Coach use: build an owned-gear inventory (fitness, kitchen, sleep, health devices) so suggestions skip what's already owned.

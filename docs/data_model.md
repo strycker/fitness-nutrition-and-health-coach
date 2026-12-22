@@ -1,6 +1,6 @@
 ---
 name: Data model: raw vs normalized values
-status: v0, 2026-12-18 (generic; builder track; first user approved the principle)
+status: v1, 2026-12-21 (generic)
 ---
 # Data model: raw values stay raw
 
@@ -39,7 +39,11 @@ The same session often lands 2–4 times (e.g., watch -> Garmin Connect -> Apple
 4. One canonical record per cluster, by source priority: rides -> Garmin (power/HR) > Peloton (class name) > Strava > Fitbod import; strength -> Fitbod (sets/reps) with HR from Garmin; HIIT/classes -> Peloton (class) with HR from Garmin; yoga -> Mirror/Down Dog. Other copies get `duplicate_of = <canonical id>`; nothing is deleted.
 5. Field merge: the canonical row may borrow fields from duplicates (class title, power, HR) with the source noted.
 
-Example audit (one user's multi-year history): about a third of Apple Health workout records and ~13% of Strava activities were cross-platform duplicates, inflating cardio hours by 15-25% in some years.
+Typical audit result: when several apps share workouts, a large share of records (often 10-40%, depending on how many apps write to Apple Health) are cross-platform duplicates, and cardio hours can be inflated by double digits until they're de-duplicated. Check your own data; the share varies widely.
+
+**Ambiguous duplicates are flagged, not merged.** If a cluster doesn't clearly meet the overlap rule (for example, two records with different activity classes, or starts 5-10 minutes apart), mark it `dedup_status = review` and keep both until the user or a later rule decides.
+
+**Timestamps keep three fields:** UTC time, local wall-clock time, and the IANA time-zone ID (e.g., `Europe/Berlin`). This keeps travel weeks and DST changes correct and lets you re-derive either view later.
 
 ## Modeled columns (v1, 2026-12-20)
 Pattern: `<metric>_raw` (source, never edited) · `<metric>_norm` (unit/time-zone/dedup normalized) · `<metric>_est_<model>` (modeled, with model version and fit date). Examples: `bf_pct_est_composite_v1` (inverse-variance blend of Navy tape, scale BIA 7-day mean, weight trend; anchored to DEXA), `waist_cm_est_photo_v1` (silhouette width calibrated to tape). Every modeled column stores model version so history can be re-fit.
