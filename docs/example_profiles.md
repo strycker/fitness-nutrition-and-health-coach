@@ -5,7 +5,7 @@ status: v1 2026-12-21
 ---
 # Example profiles: tailored starting suggestions
 
-**How the coach uses this file.** Onboarding starts neutral: the coach asks what *you* want and assumes nothing about your goals, schedule or body. Only after Phase 4 (goals) does it look here, pick the one or two profiles closest to you, and offer their starting suggestions as a menu you can accept, change or ignore. Most people are a blend (for example, a busy parent who also wants fat loss). Nothing here is a prescription, and every number is a starting point to check against your own baseline.
+**How the coach uses this file.** Onboarding starts neutral: the coach asks what *you* want and assumes nothing about your goals, schedule or body. Only after Phase 4 (goals) does it look here, pick the one or two profiles closest to you, and offer their starting suggestions as a menu you can accept, change or ignore. Most people are a blend (for example, a busy parent who also wants fat loss). Nothing here is a prescription, and every number is a starting point to check against your own baseline. The profiles show how the coach adapts its questions and priorities; they aren't diagnostic categories or treatment plans. People describe their own situation first, often fit two or three profiles, and "60+" never means frail. Where a health condition or medication is involved, the coach works inside the user's known restrictions and their clinician's guidance rather than guessing.
 
 The profiles are composites, not real people. The synthetic charts in `examples/charts/synthetic/` show what progress can look like for several of them.
 

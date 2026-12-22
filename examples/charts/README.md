@@ -2,7 +2,7 @@
 
 Two sets: six share-safe charts built from real history with every value relative, and ten synthetic charts (made-up data) for other kinds of users.
 
-## Share-safe charts (relative values only)
+## Share-safe charts: TRANSFORMED REAL DATA (relative values only)
 
 Charts from a real history, rendered "share-safe": every axis is relative (indexed to a baseline, % of personal best, minutes vs. typical, or unlabeled 5-unit gridlines), so no absolute body or health values are shown. Use them as examples of the plot catalog (`docs/plot_catalog.md`), not as norms.
 
@@ -17,7 +17,7 @@ Charts from a real history, rendered "share-safe": every axis is relative (index
 
 To make your own share-safe versions: index each series to a baseline or its peak, drop absolute axis labels, and run a privacy check before publishing.
 
-## Synthetic charts (made-up data)
+## SYNTHETIC charts (made-up data)
 
 Every chart in `synthetic/` uses invented data for the example profiles in `docs/example_profiles.md`, and says so in its footer. Regenerate them with `python synthetic/make_synthetic_charts.py OUTDIR`.
 

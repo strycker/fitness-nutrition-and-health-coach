@@ -48,6 +48,8 @@ You can start with conversation only and add data later. Onboarding starts neutr
 | `CONTRIBUTING.md`, `SECURITY.md` | How to suggest changes; how to report a privacy problem |
 
 ## Privacy
+This repo holds the framework (prompt, docs, templates) and example charts only: no one's personal data, exports, configurations or coaching history. Example charts are labeled **SYNTHETIC** (made-up data) or **TRANSFORMED REAL DATA** (relative values only).
+
 Never commit personal data to a fork: profiles, exports, body photos, scans, lab results, or charts with real values. The `.gitignore` blocks `users/`, data files, images and scans by default. See `docs/privacy_and_retention.md`.
 
 ## Limitations
@@ -55,7 +57,7 @@ Never commit personal data to a fork: profiles, exports, body photos, scans, lab
 - It can't sync with your apps. You export data and bring it in; it can't write workouts back to apps either.
 - Wearable numbers (calorie burn, VO2max, body fat) are estimates. The coach treats them as trends, not truth.
 - It isn't a clinician. It coaches training, food and habits and points you to a doctor when something needs one.
-- It's built and tested by a small group of friends and family, so expect rough edges.
+- Testing so far is informal, with friends and family, to find usability problems and improve the workflow. It doesn't show that the coach is effective or safe for every kind of person.
 
 ## Status
 v2.2 (2026-12-21). In daily use by its first users. The personal coaching loop is still being validated, so expect changes. See `CHANGELOG.md`.
